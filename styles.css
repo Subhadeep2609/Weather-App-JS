@@ -9,11 +9,17 @@ body {
     justify-content: center;
     align-items: center;
     background-color: #1F2937;
-    min-height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
 }
 
 .wrapper {
     width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
     padding: 16px;
     text-align: center;
 }
@@ -65,7 +71,9 @@ input {
     font-size: 1rem;
     text-align: center;
     border-radius: 5px;
-    flex: 1 1 100%;
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 100%;
 }
 
 
@@ -75,8 +83,10 @@ input {
     }
 
     #container > div {
-        flex: 1 1 100%;
         padding: 16px;
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 100%;
     }
 }
 
@@ -101,8 +111,10 @@ input {
     }
 
     #container > div {
-        flex: 1 1 calc(50% - 20px);
         padding: 30px;
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 48%;
     }
 }
 
@@ -121,8 +133,10 @@ input {
     }
 
     #container > div {
-        flex: 1 1 calc(33% - 20px);
         padding: 40px;
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 31%;
     }
 }
 
@@ -141,17 +155,11 @@ input {
     }
 
     #container > div {
-        flex: 1 1 calc(25% - 20px);
         padding: 50px;
         font-size: 1.25rem;
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 23%;
     }
 }
 
-/* Above 1440px */
-@media (min-width: 1441px) {
-    .wrapper {
-        max-width: 1800px;
-        margin: 0 auto;
-        padding: 120px 240px;
-    }
-}
