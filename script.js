@@ -12,11 +12,7 @@ async function weatherFetch() {
       `https://api.weatherapi.com/v1/current.json?key=0c80b2b56f1943ada19100744230103&q=${inputVal}&aqi=no`,
     );
     const data = await apiCall.json();
-    console.log(data)
-    console.log(data.location.country);
-    console.log(data.current.temp_c);
-    console.log(data.current.feelslike_c);
-    console.log(data.current.condition.text);
+
 
     if (data.current.condition.text === "Sunny") {
       src = "./animated/cloudy-day-1.svg";
